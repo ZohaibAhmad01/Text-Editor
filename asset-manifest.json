@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Text-Editor/static/css/main.1081b4a9.css",
+    "main.js": "/Text-Editor/static/js/main.8ad3ed27.js",
+    "static/js/453.b4628729.chunk.js": "/Text-Editor/static/js/453.b4628729.chunk.js",
+    "index.html": "/Text-Editor/index.html",
+    "main.1081b4a9.css.map": "/Text-Editor/static/css/main.1081b4a9.css.map",
+    "main.8ad3ed27.js.map": "/Text-Editor/static/js/main.8ad3ed27.js.map",
+    "453.b4628729.chunk.js.map": "/Text-Editor/static/js/453.b4628729.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1081b4a9.css",
+    "static/js/main.8ad3ed27.js"
+  ]
+}
